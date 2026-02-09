@@ -38,8 +38,7 @@ Ideal for:
 - Consumer apps
 - Enterprise dashboards
 
-
-----
+---
 
 ✅ Recommended (README / docs)
 
@@ -208,14 +207,6 @@ MIT
 - “Why This Package” speaks to CTOs & founders
 - Sponsor section builds trust + brand recall
 
-If you want next:
-- npm **badge section**
-- GitHub **Open Graph preview**
-- short **landing page copy**
-- or auto-generated **TypeScript types**
-
-Just tell me 🚀
-
 
 ---
 
@@ -267,6 +258,16 @@ app.use(cors({
   },
   credentials: true
 }));
+
+
+Sponsor
+
+This project is sponsored and maintained by Stockbase.
+
+🔗 https://stockbase.pro
+
+Stockbase is building next-generation financial and AI-driven platforms focused on speed, security, and user experience.
+
 
 
 
